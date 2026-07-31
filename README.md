@@ -7,7 +7,7 @@ I am a passionate **Graphic Designer** and an **aspiring Full Stack Developer**.
 - 🌱 **Currently Learning:** Advanced web development frameworks & backend tools.
 - 🎯 **Goal:** To build beautiful, functional, and efficient digital products.
 # 💫 About Me:
-<br><br>🖥️ Frontend Web Developer<br>💻 Focused on HTML, CSS, JavaScript & React<br>💖 Love building beautiful user interfaces<br>📱 Responsive Design Enthusiast<br>🚀 Exploring modern web technologies every day
+🖥️ Frontend Web Developer<br>💻 Focused on HTML, CSS, JavaScript & React<br>💖 Love building beautiful user interfaces<br>📱 Responsive Design Enthusiast<br>🚀 Exploring modern web technologies every day
 
 
 ## 🌐 Socials:
